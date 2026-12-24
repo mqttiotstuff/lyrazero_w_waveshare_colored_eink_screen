@@ -1,0 +1,4 @@
+# The processor of the board (RK3506B). The default ARMv7 target does not use
+# NEON; this setting enables it, with VFPv4.
+[target.armv7-unknown-linux-gnueabihf]
+rustflags = ["-C", "target-cpu=cortex-a7"]
