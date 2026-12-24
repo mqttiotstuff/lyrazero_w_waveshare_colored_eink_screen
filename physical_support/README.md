@@ -4,6 +4,12 @@ How to put the panel, the HAT and the Lyra Zero W inside the **Inspire Milo 13×
 
 **Status: the frame is built and working** since 24 December 2026. It is the [simplest version](#simplest-reuse-the-original-back), on the original back, with [another fixing for the boards](#as-built). The rest of this page is the plan made before the build: its sizes marked as estimated come from photos, not from the finished frame.
 
+**Before:** the projection made by Claude Opus from photos of the parts, before the build.
+
+![Projection: the panel in the frame, made from photos of the parts](images/mockup_front.jpg)
+
+**After:** the real frame, built and working.
+
 ![The finished frame, showing a picture](images/built_front.jpg)
 
 ## In short

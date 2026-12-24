@@ -248,6 +248,12 @@ The same program runs an HTTP server at boot, so the studio can send pictures ov
 
 The panel and the boards fit in a 13 × 18 cm picture frame, the **Inspire Milo** (200 × 150 mm outside, about 30 mm deep). **The frame is built and working** since 24 December 2026. The plan is in [`physical_support/`](physical_support/README.md), with drawings to scale.
 
+**Before:** the projection made by Claude Opus from photos of the parts, before the build.
+
+![Projection: the panel in the frame, made from photos of the parts](physical_support/images/mockup_front.jpg)
+
+**After:** the real frame, built and working.
+
 ![The finished frame, showing a picture](physical_support/images/built_front.jpg)
 
 It is the simplest version: it keeps the original MDF back of the frame and needs no 3D print.
