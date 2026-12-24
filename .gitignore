@@ -4,6 +4,7 @@ target/
 
 # Photos as taken, with position and phone data. See doc/tools/strip_photo_metadata.py
 /screen_real_feedback/originals/
+/physical_support/originals/
 
 # Documents of the manufacturers. Run datasheets/fetch.sh to get them.
 /datasheets/linux/
@@ -13,3 +14,6 @@ target/
 /os/*.zip
 /os/Luckfox_Lyra_Zero_W_Flash_*/
 /os/tools/
+
+# Parts exported by physical_support/cad/render.sh
+/physical_support/cad/out/

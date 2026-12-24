@@ -244,6 +244,36 @@ The same program runs an HTTP server at boot, so the studio can send pictures ov
 - Driver using GPIO 3, 11 and 12
 - Panel put to sleep after the test
 
+## Picture frame
+
+The panel and the boards fit in a 13 × 18 cm picture frame, the **Inspire Milo** (200 × 150 mm outside, about 30 mm deep). The plan is in [`physical_support/`](physical_support/README.md), with drawings to scale.
+
+![Mock-up: the panel in the frame](physical_support/images/mockup_front.jpg)
+
+*Mock-up made from photos of the parts, not a photo of the finished frame.*
+
+The simplest version keeps the original MDF back of the frame and needs no 3D print:
+
+![Layout of the parts on the original back](physical_support/images/reuse_back.jpg)
+
+- Open the mat from 140 × 90 to **159 × 95 mm**, so that it shows the picture and hides the borders of the panel.
+- Remove the leg and the top hanger, and cut a 30 × 9 mm notch in the back for the orange cable.
+- Tape the panel on the front with thin double-sided tape. No liquid glue and no hot glue.
+- Screw the Zero W on two glued wood strips, then plug the HAT on it. Screws of 6 mm at most, so that they do not reach the panel.
+- The HAT connector sticks out by 6 to 7 mm. Pads of 8 mm on the corners of the frame make up for it.
+
+| To make | File |
+| --- | --- |
+| Original back, steps | [`physical_support/`](physical_support/README.md#simplest-reuse-the-original-back) |
+| Original back, template 1:1 on A4 | [`plan_reuse_back_A4.svg`](physical_support/images/plan_reuse_back_A4.svg) |
+| Closed back, 3D printed or wooden, and desk cradle | [`eink_frame_drawings.pdf`](physical_support/cad/drawings/eink_frame_drawings.pdf), [3D model](physical_support/cad/eink_frame.scad) |
+
+**See the 3D model in the browser**, nothing to install: [original back, exploded](https://ochafik.com/openscad2/#H4sIAAAAAAAC/3VPPU/EMAz9L2E9NdIxIDojZnaEIpO614ikCbbT0qv633F7YkCIzX5f9ltNAYLEpl0NeAkTvoAMpjUWw/jheuWwYQ+dORnOlTyq9HVV13+qSlGJQaRway3B3FyCDPW9MpLPo+Aojc/Jpk+RkIWl9r2NC8EVKbvZzTAhD0DofI6ZsHPHDfaEONoEYbRlWDh4iI5rKZnE6uU/n2xvJzMBHc2mgLM+xSGViA6/SswdquRkegSpdJRSvTIa95wpgZyfdsd0Mb/h+wOWuJtvsauJsOQq+5Q0V/lUo4Td2AXJZNoeIuNNj7oKVd18ZckpXH8QDTwaq/+uf+wezt5s2zcoRRgBoAEAAA==), [printed back, exploded](https://ochafik.com/openscad2/#H4sIAAAAAAAC/3VPPU/DQAz9L2atelIZEJkRMztCkbk4zYm7ONi+hDbqf8dNxYAQm/2+7LfChIJFoVkBo6WZXtAGaCBQGj/a3jnaa8QOdqBcJZJLX1d3/aeqkp0YzCZtQhBc9sdkQ32vShJ5NBptH7mE8mmW2NRq34d8EjyTcLu0C86kAwq1kTMLde12Q6MQjaFgGsM0nDRFzK3WaWKx4Jf/fHJ528GMsjWbEy3+FH1NmTtybgc9oVXZ2rjQGc95ZilohyeX6nyE3/D9Blu+mm95K2Q8cbXrVDzX+VKzpauxS8YCTY9Z6aYnX02qb7GqcUnnH8QDt6ruv+sfu4dDhMvlG1Bg/I6ZAQAA), or [all the views](physical_support/README.md#see-the-model-online). The first display takes up to a minute.
+
+[![The parts of the frame, exploded](physical_support/images/simple_exploded.png)](https://ochafik.com/openscad2/#H4sIAAAAAAAC/3VPPU/EMAz9L2E9NdIxIDojZnaEIpO614ikCbbT0qv633F7YkCIzX5f9ltNAYLEpl0NeAkTvoAMpjUWw/jheuWwYQ+dORnOlTyq9HVV13+qSlGJQaRway3B3FyCDPW9MpLPo+Aojc/Jpk+RkIWl9r2NC8EVKbvZzTAhD0DofI6ZsHPHDfaEONoEYbRlWDh4iI5rKZnE6uU/n2xvJzMBHc2mgLM+xSGViA6/SswdquRkegSpdJRSvTIa95wpgZyfdsd0Mb/h+wOWuJtvsauJsOQq+5Q0V/lUo4Td2AXJZNoeIuNNj7oKVd18ZckpXH8QDTwaq/+uf+wezt5s2zcoRRgBoAEAAA==)
+
+The depths were estimated from photos. Measure the frame before printing the closed back.
+
 ## Status
 
 | Step | State |
@@ -259,6 +289,7 @@ The same program runs an HTTP server at boot, so the studio can send pictures ov
 | Wi-Fi | Done, with `screen_sw/scripts/wifi.sh` |
 | Studio in a browser | Done, in [`studio/web/`](studio/README.md#web-demonstration) |
 | Sleep after refresh confirmed | Done: the demo sends deep sleep after refresh |
+| Picture frame | Designed, not built yet, in [`physical_support/`](physical_support/README.md) |
 
 ## References
 

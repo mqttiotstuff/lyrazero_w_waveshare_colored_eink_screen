@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="700" viewBox="0 0 960 700" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="960" height="700" fill="#fff"/>
+<rect x="84.00" y="59.00" width="792.00" height="572.00" rx="0" fill="#f4f1ea" stroke="#222" stroke-width="1"/>
+<rect x="130.20" y="136.00" width="699.60" height="418.00" rx="0" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+<rect x="172.00" y="147.00" width="616.00" height="396.00" rx="0" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="105.56" y="113.12" width="748.88" height="489.28" rx="0" fill="none" stroke="#66736c" stroke-width="1.3" stroke-dasharray="2 4"/>
+<text x="480.00" y="337.00" font-size="16" fill="#b3261e" text-anchor="middle" font-weight="bold">New opening 159 × 95: cut on this line</text>
+<text x="480.00" y="361.00" font-size="13" fill="#222" text-anchor="middle">0.5 mm over the picture on each side</text>
+<text x="180.80" y="525.40" font-size="12.5" fill="#777" text-anchor="start">opening today: 140 × 90 (dashed)</text>
+<line x1="84.00" y1="35.00" x2="876.00" y2="35.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="84.00" y1="31.00" x2="84.00" y2="39.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="876.00" y1="31.00" x2="876.00" y2="39.00" stroke="#b3261e" stroke-width="1"/>
+<text x="480.00" y="30.00" font-size="13" fill="#b3261e" text-anchor="middle">180</text>
+<line x1="62.00" y1="59.00" x2="62.00" y2="631.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="58.00" y1="59.00" x2="66.00" y2="59.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="58.00" y1="631.00" x2="66.00" y2="631.00" stroke="#b3261e" stroke-width="1"/>
+<text x="56.00" y="345.00" font-size="13" fill="#b3261e" text-anchor="middle" transform="rotate(-90 56.00 345.00)">130</text>
+<line x1="84.00" y1="655.00" x2="130.20" y2="655.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="84.00" y1="651.00" x2="84.00" y2="659.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="130.20" y1="651.00" x2="130.20" y2="659.00" stroke="#b3261e" stroke-width="1"/>
+<text x="107.10" y="671.00" font-size="13" fill="#b3261e" text-anchor="middle">10.5</text>
+<line x1="898.00" y1="554.00" x2="898.00" y2="631.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="894.00" y1="554.00" x2="902.00" y2="554.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="894.00" y1="631.00" x2="902.00" y2="631.00" stroke="#b3261e" stroke-width="1"/>
+<text x="913.00" y="592.50" font-size="13" fill="#b3261e" text-anchor="middle" transform="rotate(-90 913.00 592.50)">17.5</text>
+<line x1="130.20" y1="655.00" x2="829.80" y2="655.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="130.20" y1="651.00" x2="130.20" y2="659.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="829.80" y1="651.00" x2="829.80" y2="659.00" stroke="#b3261e" stroke-width="1"/>
+<text x="480.00" y="671.00" font-size="13" fill="#b3261e" text-anchor="middle">159</text>
+<line x1="898.00" y1="136.00" x2="898.00" y2="554.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="894.00" y1="136.00" x2="902.00" y2="136.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="894.00" y1="554.00" x2="902.00" y2="554.00" stroke="#b3261e" stroke-width="1"/>
+<text x="913.00" y="345.00" font-size="13" fill="#b3261e" text-anchor="middle" transform="rotate(-90 913.00 345.00)">95</text>
+<text x="480.00" y="688.00" font-size="12.5" fill="#666" text-anchor="middle">Seen from the front, landscape. The dotted outline is the panel glass.</text>
+</svg>

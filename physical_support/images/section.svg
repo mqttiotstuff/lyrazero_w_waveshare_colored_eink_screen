@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="520" viewBox="0 0 1180 520" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1180" height="520" fill="#fff"/>
+<rect x="80.00" y="216.00" width="60.80" height="192.00" rx="0" fill="#c9a77c" stroke="#222" stroke-width="0.8"/>
+<rect x="140.80" y="372.80" width="30.40" height="35.20" rx="0" fill="#c9a77c" stroke="#222" stroke-width="0.8"/>
+<rect x="979.20" y="216.00" width="60.80" height="192.00" rx="0" fill="#c9a77c" stroke="#222" stroke-width="0.8"/>
+<rect x="948.80" y="372.80" width="30.40" height="35.20" rx="0" fill="#c9a77c" stroke="#222" stroke-width="0.8"/>
+<rect x="144.00" y="360.00" width="832.00" height="12.80" rx="0" fill="#cfeaf4" stroke="#222" stroke-width="0.8"/>
+<rect x="144.00" y="350.40" width="112.00" height="9.60" rx="0" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<rect x="864.00" y="350.40" width="112.00" height="9.60" rx="0" fill="#fff" stroke="#222" stroke-width="0.8"/>
+<rect x="185.60" y="344.64" width="711.68" height="5.76" rx="0" fill="#8a968f" stroke="#222" stroke-width="0.8"/>
+<rect x="201.60" y="325.44" width="775.04" height="16.00" rx="0" fill="#7cc79a" stroke="#222" stroke-width="0.8"/>
+<rect x="899.84" y="341.44" width="76.80" height="8.96" rx="0" fill="#7cc79a" stroke="#222" stroke-width="0.8"/>
+<polyline points="195.20,347.84 172.80,345.92 166.40,333.12 176.00,317.76 278.40,312.64" fill="none" stroke="#e07b1f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="275.20" y="313.92" width="134.40" height="7.68" rx="0" fill="#1f5a96" stroke="#222" stroke-width="0.8"/>
+<rect x="275.20" y="301.12" width="32.00" height="12.80" rx="0" fill="#eee6d0" stroke="#222" stroke-width="0.8"/>
+<rect x="377.60" y="301.12" width="32.00" height="12.80" rx="0" fill="#eee6d0" stroke="#222" stroke-width="0.8"/>
+<polyline points="406.40,306.24 617.60,304.96 630.40,296.00 617.60,287.04 329.60,283.20 316.80,270.40 329.60,257.60 585.60,232.00 668.80,216.00" fill="none" stroke="#8fa3c7" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="672.00" y="299.84" width="38.40" height="25.60" rx="0" fill="#7cc79a" stroke="#222" stroke-width="0.8"/>
+<rect x="673.92" y="232.00" width="34.56" height="60.16" rx="0" fill="#a9dcbf" stroke="#222" stroke-width="0.8"/>
+<rect x="683.52" y="211.52" width="15.36" height="103.68" rx="0" fill="#999" stroke="#222" stroke-width="0.8"/>
+<rect x="819.20" y="299.84" width="38.40" height="25.60" rx="0" fill="#7cc79a" stroke="#222" stroke-width="0.8"/>
+<rect x="821.12" y="232.00" width="34.56" height="60.16" rx="0" fill="#a9dcbf" stroke="#222" stroke-width="0.8"/>
+<rect x="830.72" y="211.52" width="15.36" height="103.68" rx="0" fill="#999" stroke="#222" stroke-width="0.8"/>
+<rect x="668.80" y="292.16" width="192.00" height="7.68" rx="0" fill="#2a2a2d" stroke="#222" stroke-width="0.8"/>
+<rect x="667.20" y="221.76" width="195.20" height="10.24" rx="0" fill="#1f5a96" stroke="#222" stroke-width="0.8"/>
+<rect x="658.56" y="271.68" width="47.36" height="20.48" rx="0" fill="#b9bec4" stroke="#222" stroke-width="0.8"/>
+<rect x="668.80" y="208.96" width="32.00" height="12.80" rx="0" fill="#eee6d0" stroke="#222" stroke-width="0.8"/>
+<rect x="812.80" y="183.36" width="51.20" height="38.40" rx="0" fill="#eee6d0" stroke="#222" stroke-width="0.8"/>
+<rect x="86.40" y="164.80" width="947.20" height="12.80" rx="0" fill="#6f9fd6" stroke="#222" stroke-width="0.8"/>
+<rect x="86.40" y="177.60" width="76.80" height="38.40" rx="0" fill="#6f9fd6" stroke="#222" stroke-width="0.8"/>
+<rect x="956.80" y="177.60" width="76.80" height="38.40" rx="0" fill="#6f9fd6" stroke="#222" stroke-width="0.8"/>
+<rect x="880.00" y="177.60" width="51.20" height="144.64" rx="0" fill="#6f9fd6" stroke="#222" stroke-width="0.8"/>
+<rect x="188.80" y="177.60" width="51.20" height="144.64" rx="0" fill="none" stroke="#6f9fd6" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="40.00" y1="216.00" x2="1058.00" y2="216.00" stroke="#b3261e" stroke-width="1.2" stroke-dasharray="8 5"/>
+<text x="1062.00" y="220.00" font-size="12" fill="#b3261e" text-anchor="start">back edge</text>
+<text x="1062.00" y="234.00" font-size="12" fill="#b3261e" text-anchor="start">of the frame</text>
+<line x1="58.00" y1="216.00" x2="58.00" y2="408.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="54.00" y1="216.00" x2="62.00" y2="216.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="54.00" y1="408.00" x2="62.00" y2="408.00" stroke="#b3261e" stroke-width="1"/>
+<text x="52.00" y="312.00" font-size="13" fill="#b3261e" text-anchor="middle" transform="rotate(-90 52.00 312.00)">30 mm</text>
+<line x1="58.00" y1="164.80" x2="58.00" y2="216.00" stroke="#b3261e" stroke-width="1"/>
+<line x1="54.00" y1="164.80" x2="62.00" y2="164.80" stroke="#b3261e" stroke-width="1"/>
+<line x1="54.00" y1="216.00" x2="62.00" y2="216.00" stroke="#b3261e" stroke-width="1"/>
+<text x="52.00" y="190.40" font-size="13" fill="#b3261e" text-anchor="middle" transform="rotate(-90 52.00 190.40)">8 mm</text>
+<text x="560.00" y="495.00" font-size="14" fill="#666" text-anchor="middle" font-weight="bold">FRONT (viewer)</text>
+<text x="560.00" y="28.00" font-size="14" fill="#666" text-anchor="middle" font-weight="bold">WALL SIDE</text>
+<line x1="180.00" y1="80.00" x2="240.00" y2="171.20" stroke="#777" stroke-width="0.8"/>
+<circle cx="240.0" cy="171.2" r="2.4" fill="#444"/>
+<text x="180.00" y="75.00" font-size="13" fill="#222" text-anchor="middle">Printed cover, 2 mm floor</text>
+<line x1="385.00" y1="80.00" x2="464.00" y2="267.20" stroke="#777" stroke-width="0.8"/>
+<circle cx="464.0" cy="267.2" r="2.4" fill="#444"/>
+<text x="385.00" y="75.00" font-size="13" fill="#222" text-anchor="middle">Flat cable in a loose Z</text>
+<line x1="575.00" y1="80.00" x2="752.00" y2="226.88" stroke="#777" stroke-width="0.8"/>
+<circle cx="752.0" cy="226.9" r="2.4" fill="#444"/>
+<text x="575.00" y="75.00" font-size="13" fill="#222" text-anchor="middle">HAT</text>
+<line x1="690.00" y1="105.00" x2="777.60" y2="296.00" stroke="#777" stroke-width="0.8"/>
+<circle cx="777.6" cy="296.0" r="2.4" fill="#444"/>
+<text x="690.00" y="100.00" font-size="13" fill="#222" text-anchor="middle">Zero W</text>
+<line x1="850.00" y1="80.00" x2="838.40" y2="200.00" stroke="#777" stroke-width="0.8"/>
+<circle cx="838.4" cy="200.0" r="2.4" fill="#444"/>
+<text x="850.00" y="75.00" font-size="13" fill="#222" text-anchor="middle">Empty 8-pin connector: highest point</text>
+<line x1="960.00" y1="110.00" x2="905.60" y2="244.80" stroke="#777" stroke-width="0.8"/>
+<circle cx="905.6" cy="244.8" r="2.4" fill="#444"/>
+<text x="960.00" y="105.00" font-size="13" fill="#222" text-anchor="middle">Post</text>
+<line x1="150.00" y1="427.00" x2="169.60" y2="334.40" stroke="#777" stroke-width="0.8"/>
+<circle cx="169.6" cy="334.4" r="2.4" fill="#444"/>
+<text x="150.00" y="440.00" font-size="13" fill="#222" text-anchor="middle">Orange cable, bend only here</text>
+<line x1="330.00" y1="447.00" x2="342.40" y2="317.76" stroke="#777" stroke-width="0.8"/>
+<circle cx="342.4" cy="317.8" r="2.4" fill="#444"/>
+<text x="330.00" y="460.00" font-size="13" fill="#222" text-anchor="middle">Adapter, foam tape</text>
+<line x1="480.00" y1="427.00" x2="496.00" y2="347.20" stroke="#777" stroke-width="0.8"/>
+<circle cx="496.0" cy="347.2" r="2.4" fill="#444"/>
+<text x="480.00" y="440.00" font-size="13" fill="#222" text-anchor="middle">Panel</text>
+<line x1="610.00" y1="447.00" x2="611.20" y2="334.40" stroke="#777" stroke-width="0.8"/>
+<circle cx="611.2" cy="334.4" r="2.4" fill="#444"/>
+<text x="610.00" y="460.00" font-size="13" fill="#222" text-anchor="middle">Carrier plate</text>
+<line x1="740.00" y1="427.00" x2="739.20" y2="366.40" stroke="#777" stroke-width="0.8"/>
+<circle cx="739.2" cy="366.4" r="2.4" fill="#444"/>
+<text x="740.00" y="440.00" font-size="13" fill="#222" text-anchor="middle">Frame glass, 2 mm</text>
+<line x1="900.00" y1="447.00" x2="880.00" y2="355.52" stroke="#777" stroke-width="0.8"/>
+<circle cx="880.0" cy="355.5" r="2.4" fill="#444"/>
+<text x="900.00" y="460.00" font-size="13" fill="#222" text-anchor="middle">Mat, opening 159 × 95</text>
+</svg>
