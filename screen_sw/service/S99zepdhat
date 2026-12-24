@@ -1,0 +1,34 @@
+#!/bin/sh
+# Start the e-paper HTTP server at boot. Installed in /etc/init.d by deploy.sh.
+# The name sorts after S99luckfoxconfigload, which sets the board pins.
+
+BIN=/root/epd-hat/epd-hat
+ADDRESS=0.0.0.0:8080
+PIDFILE=/var/run/epd-hat.pid
+LOG=/var/log/epd-hat.log
+
+case "$1" in
+	start)
+		if [ ! -e /dev/spidev0.0 ]; then
+			luckfox-config spi enable 0 --sclk 8 --mosi 6 --miso 7 --cs 10 --speed 4000000
+		fi
+		printf "Starting epd-hat: "
+		start-stop-daemon -S -q -b -m -p "$PIDFILE" -x /bin/sh -- \
+			-c "exec $BIN serve $ADDRESS >>$LOG 2>&1"
+		[ $? = 0 ] && echo "OK" || echo "FAIL"
+		;;
+	stop)
+		printf "Stopping epd-hat: "
+		start-stop-daemon -K -q -p "$PIDFILE"
+		[ $? = 0 ] && echo "OK" || echo "FAIL"
+		rm -f "$PIDFILE"
+		;;
+	restart)
+		"$0" stop
+		sleep 1
+		"$0" start
+		;;
+	*)
+		echo "Usage: $0 {start|stop|restart}"
+		exit 1
+esac

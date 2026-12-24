@@ -1,0 +1,40 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Waveshare 7.3inch e-Paper HAT (F) on Luckfox Lyra Zero W.
+ *
+ * The HAT uses the Raspberry Pi physical pins. On the Zero W those pins are:
+ *   CLK  pin 23  RM_IO8   GPIO0_B0
+ *   MOSI pin 19  RM_IO6   GPIO0_A6
+ *   MISO pin 21  RM_IO7   GPIO0_A7   unused by the HAT, kept for SPI0
+ *   CS   pin 24  RM_IO10  GPIO0_B2
+ *   RST  pin 11  RM_IO3   GPIO0_A3   Linux GPIO 3
+ *   DC   pin 22  RM_IO11  GPIO0_B3   Linux GPIO 11
+ *   BUSY pin 18  RM_IO12  GPIO0_B4   Linux GPIO 12
+ *
+ * Include this file from the board DTS after rk3506-luckfox-lyra-ultra.dtsi.
+ */
+
+&spi0 {
+	status = "okay";
+	num-cs = <1>;
+	pinctrl-names = "default";
+	pinctrl-0 = <&rm_io8_spi0_clk &rm_io7_spi0_miso &rm_io6_spi0_mosi &rm_io10_spi0_csn0>;
+
+	spidev@0 {
+		compatible = "rockchip,spidev";
+		reg = <0>;
+		spi-max-frequency = <4000000>;
+		status = "okay";
+	};
+};
+
+&pinctrl {
+	epd_hat {
+		epd_hat_gpio: epd-hat-gpio {
+			rockchip,pins =
+				<0 RK_PA3 RK_FUNC_GPIO &pcfg_pull_none>,	/* RST, pin 11 */
+				<0 RK_PB3 RK_FUNC_GPIO &pcfg_pull_none>,	/* DC, pin 22 */
+				<0 RK_PB4 RK_FUNC_GPIO &pcfg_pull_up>;	/* BUSY, pin 18 */
+		};
+	};
+};

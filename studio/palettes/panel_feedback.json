@@ -1,0 +1,23 @@
+{
+  "name": "panel-feedback-20261224-c",
+  "source": "screen_real_feedback/20261224_102932.jpg and datasheets/epaper/panel_7in3_F_datasheet.pdf, section 8-1",
+  "note": "colors: look of each ink in the panel photo, sRGB, each ink divided by the paper light at its own position. lab: datasheet L*a*b* (spectrophotometer), used to choose inks.",
+  "colors": {
+    "black": [56, 52, 64],
+    "white": [175, 153, 146],
+    "green": [68, 93, 85],
+    "blue": [74, 71, 105],
+    "red": [134, 67, 60],
+    "yellow": [170, 120, 74],
+    "orange": [141, 73, 63]
+  },
+  "lab": {
+    "black": [17.6, 8.3, -8.9],
+    "white": [70.6, -0.4, 2.4],
+    "green": [38.3, -26.0, 13.4],
+    "blue": [28.0, 9.2, -25.0],
+    "red": [37.6, 35.9, 17.4],
+    "yellow": [65.5, -6.7, 46.4],
+    "orange": [44.4, 30.0, 24.9]
+  }
+}

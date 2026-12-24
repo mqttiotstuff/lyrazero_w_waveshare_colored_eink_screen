@@ -1,0 +1,7 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Luckfox Lyra Zero W, microSD boot, with the Waveshare e-Paper HAT on SPI0.
+ */
+
+#include "rk3506b-luckfox-lyra-zero-w-sd.dts"
+#include "lyra-zero-w-epd-hat.dtsi"

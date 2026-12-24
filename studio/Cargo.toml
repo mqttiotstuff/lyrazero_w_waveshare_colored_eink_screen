@@ -1,0 +1,26 @@
+[package]
+name = "epd-studio"
+version = "0.1.0"
+edition = "2021"
+description = "Desktop dithering studio for the Waveshare 7.3inch e-Paper (F)"
+license = "MIT"
+
+[dependencies]
+eframe = "0.38.1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "pnm", "webp", "gif"] }
+rfd = "0.18"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# The device speaks plain HTTP on the local network, so TLS is left out.
+ureq = { version = "3", default-features = false }
+
+[profile.release]
+lto = true
+codegen-units = 1
+
+# The picture code is too slow without optimisation, and the test MCP uses this build.
+[profile.dev.package.epd-studio]
+opt-level = 2
+
+[profile.dev.package.image]
+opt-level = 2

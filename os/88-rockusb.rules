@@ -1,0 +1,2 @@
+# Rockchip USB download gadget, including RK3506 Loader/Maskrom (2207:350f)
+SUBSYSTEM=="usb", ATTR{idVendor}=="2207", MODE="0666", GROUP="plugdev"

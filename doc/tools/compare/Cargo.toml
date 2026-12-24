@@ -1,0 +1,11 @@
+[package]
+name = "epd-compare"
+version = "0.1.0"
+edition = "2021"
+description = "Score the archived OKLab model and the current studio on the same pictures"
+publish = false
+
+[dependencies]
+epd-studio = { path = "../../../studio" }
+epd-old = { path = "../../archive/oklab_model" }
+image = { version = "0.25", default-features = false }

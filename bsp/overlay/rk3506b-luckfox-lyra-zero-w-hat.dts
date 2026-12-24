@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Luckfox Lyra Zero W, SPI NAND boot, with the Waveshare e-Paper HAT on SPI0.
+ * Copy this file over the SDK board DTS, or build it as the board DTS.
+ */
+
+#include "rk3506b-luckfox-lyra-zero-w.dts"
+#include "lyra-zero-w-epd-hat.dtsi"

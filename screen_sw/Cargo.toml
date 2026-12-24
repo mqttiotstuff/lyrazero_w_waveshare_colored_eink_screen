@@ -1,0 +1,16 @@
+[package]
+name = "epd-hat"
+version = "0.1.0"
+edition = "2021"
+description = "Waveshare 7.3inch e-Paper HAT (F) demo for Luckfox Lyra Zero W"
+license = "MIT"
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp", "pnm"] }
+libc = "0.2"
+tiny_http = "0.12"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
