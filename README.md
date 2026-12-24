@@ -246,7 +246,7 @@ The same program runs an HTTP server at boot, so the studio can send pictures ov
 
 ## Picture frame
 
-The panel and the boards fit in a 13 × 18 cm picture frame, the **Inspire Milo** (200 × 150 mm outside, about 30 mm deep). The plan is in [`physical_support/`](physical_support/README.md), with drawings to scale.
+The panel and the boards fit in a 13 × 18 cm picture frame, the **Inspire Milo** (200 × 150 mm outside, about 30 mm deep). **The frame is built and working** since 24 December 2026. The plan is in [`physical_support/`](physical_support/README.md), with drawings to scale.
 
 ![Mock-up: the panel in the frame](physical_support/images/mockup_front.jpg)
 
@@ -289,7 +289,7 @@ The depths were estimated from photos. Measure the frame before printing the clo
 | Wi-Fi | Done, with `screen_sw/scripts/wifi.sh` |
 | Studio in a browser | Done, in [`studio/web/`](studio/README.md#web-demonstration) |
 | Sleep after refresh confirmed | Done: the demo sends deep sleep after refresh |
-| Picture frame | Designed, not built yet, in [`physical_support/`](physical_support/README.md) |
+| Picture frame | Done: built and working, plan in [`physical_support/`](physical_support/README.md) |
 
 ## References
 

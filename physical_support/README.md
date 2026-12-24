@@ -2,9 +2,11 @@
 
 How to put the panel, the HAT and the Lyra Zero W inside the **Inspire Milo 13×18** frame: on its original back, or with 3D printed and wooden parts.
 
+**Status: the frame is built and working** since 24 December 2026. This page is the plan made before the build: its sizes marked as estimated come from photos, not from the finished frame.
+
 ![Mock-up made from the two photos: the panel in the frame, with the mat opened to 159 × 95 mm](images/mockup_front.jpg)
 
-*Mock-up made from the photos, at the real proportions.*
+*Mock-up made from the photos, at the real proportions, not a photo of the finished frame.*
 
 ## In short
 
