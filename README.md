@@ -2,9 +2,9 @@
 
 This project connects a **Luckfox Lyra Zero W** to a **Waveshare 7.3inch e-Paper HAT (F)** and drives the colour panel from Linux.
 
-**[Try the studio in your browser](https://mqttiotstuff.github.io/lyrazero_w_wireshare_colored_eink_screen/)**: drop a picture, and see how seven inks can show it.
+**[Try the studio in your browser](https://mqttiotstuff.github.io/lyrazero_w_waveshare_colored_eink_screen/)**: drop a picture, and see how seven inks can show it.
 
-[![The studio in a browser: a photograph and its seven-ink version](doc/images/web_demo.png)](https://mqttiotstuff.github.io/lyrazero_w_wireshare_colored_eink_screen/)
+[![The studio in a browser: a photograph and its seven-ink version](doc/images/web_demo.png)](https://mqttiotstuff.github.io/lyrazero_w_waveshare_colored_eink_screen/)
 
 The HAT uses the same 40-pin positions as a Raspberry Pi. Power and ground sit on those positions on the Zero W. The signal pins do **not**: the RK3506B uses Rockchip Matrix IO (`RM_IO`), so SPI, reset, data/command and busy must be assigned in software. The Waveshare Raspberry Pi demo cannot run unchanged.
 
