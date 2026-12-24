@@ -260,6 +260,8 @@ It is the simplest version: it keeps the original MDF back of the frame and need
 
 ![The back of the finished frame, with the boards and the USB-C cable](physical_support/images/built_back.jpg)
 
+*Some fixings and hanging parts are still missing, but the frame works well.*
+
 - Open the mat from 140 × 90 to **159 × 95 mm**, so that it shows the picture and hides the borders of the panel.
 - Remove the leg and the hangers, and cut a 30 × 9 mm notch in the back for the orange cable.
 - Tape the panel on the front with thin double-sided tape. No liquid glue and no hot glue.

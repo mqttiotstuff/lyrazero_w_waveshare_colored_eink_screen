@@ -25,6 +25,8 @@ How to put the panel, the HAT and the Lyra Zero W inside the **Inspire Milo 13×
 
 ![The back of the finished frame: boards, flat cable, adapter and USB-C cable](images/built_back.jpg)
 
+*Some fixings and hanging parts are still missing, but the frame works well.*
+
 The layout follows the plan: the boards at the top, the adapter over the notch, the USB-C cable leaving through the bottom. One thing changed:
 
 - **Fixing of the boards:** plastic screws, glued on the MDF with **Araldite** (two-part epoxy), instead of wood strips and metal screws. Nothing is screwed into the MDF, so no screw can reach the panel behind it, and plastic cannot short the boards.
