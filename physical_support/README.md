@@ -2,11 +2,9 @@
 
 How to put the panel, the HAT and the Lyra Zero W inside the **Inspire Milo 13×18** frame: on its original back, or with 3D printed and wooden parts.
 
-**Status: the frame is built and working** since 24 December 2026. This page is the plan made before the build: its sizes marked as estimated come from photos, not from the finished frame.
+**Status: the frame is built and working** since 24 December 2026. It is the [simplest version](#simplest-reuse-the-original-back), on the original back, with [another fixing for the boards](#as-built). The rest of this page is the plan made before the build: its sizes marked as estimated come from photos, not from the finished frame.
 
-![Mock-up made from the two photos: the panel in the frame, with the mat opened to 159 × 95 mm](images/mockup_front.jpg)
-
-*Mock-up made from the photos, at the real proportions, not a photo of the finished frame.*
+![The finished frame, showing a picture](images/built_front.jpg)
 
 ## In short
 
@@ -16,6 +14,16 @@ How to put the panel, the HAT and the Lyra Zero W inside the **Inspire Milo 13×
 - **Start with the simplest version:** [keep the original MDF back](#simplest-reuse-the-original-back), glue two wood strips on it, print nothing. The printed and wooden backs further down are for a closed, cleaner finish.
 
 **Measure before printing.** The frame depth and the board spacing below were estimated from the photos. See [step 0](#step-0-measure).
+
+## As built
+
+![The back of the finished frame: boards, flat cable, adapter and USB-C cable](images/built_back.jpg)
+
+The layout follows the plan: the boards at the top, the adapter over the notch, the USB-C cable leaving through the bottom. One thing changed:
+
+- **Fixing of the boards:** plastic screws, glued on the MDF with **Araldite** (two-part epoxy), instead of wood strips and metal screws. Nothing is screwed into the MDF, so no screw can reach the panel behind it, and plastic cannot short the boards.
+
+To do the same, put the screws in the holes of the board to space them (58 × 23 mm), glue them on the MDF, and let the epoxy harden fully before plugging or unplugging anything. Keep the glue off the boards.
 
 ## The parts
 
@@ -84,7 +92,8 @@ Measured on the photo, within about 1.5 mm: the board lies **17 mm** below the b
 | Joint | Use | Do not use |
 | --- | --- | --- |
 | Panel on the MDF | 3 or 4 strips of thin double-sided tape, 0.5 mm | Liquid glue, super glue, hot glue: the panel could not be removed, and heat or uneven pressure can break it |
-| Wood strips on the MDF | Wood glue | |
+| Boards on the MDF, as built | Plastic screws glued with Araldite (epoxy) | Glue on the boards |
+| Or: wood strips on the MDF | Wood glue | |
 | Zero W on the strips | 4 small screws, 2.2 mm, **6 mm long at most** | Longer screws: they would reach the panel. Glue on the board |
 | Adapter on the MDF | Foam tape, 1 mm | Hot glue near the connectors |
 | Pads on the frame | Cork, felt or wood, 8 mm, glued | |
@@ -94,7 +103,7 @@ Measured on the photo, within about 1.5 mm: the board lies **17 mm** below the b
 1. Bend the four clips and take the board out. Remove the leg, its hinge and the hanger at the top centre, which is under the boards. The other hanger is out of the way and can stay.
 2. The front of the board is flat, so the panel can lie directly on it. Check it again **after** removing the metal parts: slide a ruler over the front, and sand any burr or raised fibre. A bump under the glass can break the panel.
 3. Print the [template](images/plan_reuse_back_A4.svg) at 100 % and tape it on the back of the board. Cut the notch, 30 × 9 mm, and sand its edges round for the orange cable.
-4. Glue two wood strips, 30 × 7 × 4 mm. If the solder tails of the Zero W are longer than 3 mm, make the strips thicker.
+4. Glue the plastic screws with Araldite, [as built](#as-built), and skip the screwing in step 5. Or glue two wood strips, 30 × 7 × 4 mm. If the solder tails of the Zero W are longer than 3 mm, make the strips thicker.
 5. Separate the HAT from the Zero W. Screw the Zero W on the strips, USB-C ports towards the notch, then plug the HAT back.
 6. [Open the mat](#step-1-open-the-mat) to 159 × 95 mm.
 7. Tape the panel on the front, 6.5 mm above the bottom edge and centred in width. Around it, glue strips of card as thick as the panel with its tape, about 1.4 mm. They take the pressure of the clips instead of the glass.

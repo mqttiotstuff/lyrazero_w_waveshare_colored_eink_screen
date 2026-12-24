@@ -4,6 +4,7 @@ target/
 
 # Photos as taken, with position and phone data. See doc/tools/strip_photo_metadata.py
 /screen_real_feedback/originals/
+/screen_real_feedback/photos_construction/
 /physical_support/originals/
 
 # Documents of the manufacturers. Run datasheets/fetch.sh to get them.

@@ -248,18 +248,16 @@ The same program runs an HTTP server at boot, so the studio can send pictures ov
 
 The panel and the boards fit in a 13 × 18 cm picture frame, the **Inspire Milo** (200 × 150 mm outside, about 30 mm deep). **The frame is built and working** since 24 December 2026. The plan is in [`physical_support/`](physical_support/README.md), with drawings to scale.
 
-![Mock-up: the panel in the frame](physical_support/images/mockup_front.jpg)
+![The finished frame, showing a picture](physical_support/images/built_front.jpg)
 
-*Mock-up made from photos of the parts, not a photo of the finished frame.*
+It is the simplest version: it keeps the original MDF back of the frame and needs no 3D print.
 
-The simplest version keeps the original MDF back of the frame and needs no 3D print:
-
-![Layout of the parts on the original back](physical_support/images/reuse_back.jpg)
+![The back of the finished frame, with the boards and the USB-C cable](physical_support/images/built_back.jpg)
 
 - Open the mat from 140 × 90 to **159 × 95 mm**, so that it shows the picture and hides the borders of the panel.
-- Remove the leg and the top hanger, and cut a 30 × 9 mm notch in the back for the orange cable.
+- Remove the leg and the hangers, and cut a 30 × 9 mm notch in the back for the orange cable.
 - Tape the panel on the front with thin double-sided tape. No liquid glue and no hot glue.
-- Screw the Zero W on two glued wood strips, then plug the HAT on it. Screws of 6 mm at most, so that they do not reach the panel.
+- Fix the boards with **plastic screws glued on the MDF with Araldite** (epoxy). Nothing goes through the board towards the panel. The plan used two glued wood strips and short screws instead, which is also possible.
 - The HAT connector sticks out by 6 to 7 mm. Pads of 8 mm on the corners of the frame make up for it.
 
 | To make | File |
