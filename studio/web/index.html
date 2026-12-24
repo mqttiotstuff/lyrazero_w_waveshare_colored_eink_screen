@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Paper studio: seven inks in the browser</title>
+<meta name="description" content="Prepare a picture for a seven-colour e-paper panel, in the browser. The page runs the same Rust code as the desktop studio.">
+<style>
+  html, body { margin: 0; height: 100%; background: #1b1b1b; color: #ddd; font: 15px/1.45 system-ui, sans-serif; }
+  body { display: flex; flex-direction: column; }
+  header, footer { padding: 8px 14px; background: #262626; }
+  header strong { font-size: 17px; margin-right: 8px; }
+  footer { font-size: 12px; color: #aaa; }
+  a { color: #7fb8ff; }
+  main { position: relative; flex: 1; min-height: 0; }
+  canvas { display: block; width: 100%; height: 100%; }
+  #loading { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 20px; text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <strong>E-Paper studio</strong>
+  A seven-colour e-paper panel reflects light and has only seven inks. Drop a picture, and see the dots that come closest to it.
+  Your pictures stay in this browser.
+</header>
+<main>
+  <canvas id="studio"></canvas>
+  <div id="loading">Loading the studio…</div>
+</main>
+<footer>
+  Example photographs by mendhak, from the Ubuntu wallpapers, resized,
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+  Works best on a computer screen.
+  <span id="source"></span>
+</footer>
+<noscript>This page needs JavaScript and WebAssembly.</noscript>
+<script type="module">
+  // On GitHub Pages, https://user.github.io/project/ belongs to github.com/user/project.
+  const user = location.hostname.match(/^([^.]+)\.github\.io$/)?.[1];
+  const project = location.pathname.split("/")[1];
+  if (user && project) {
+    const link = document.createElement("a");
+    link.href = `https://github.com/${user}/${project}`;
+    link.textContent = "Source code";
+    document.getElementById("source").append(link);
+  }
+
+  try {
+    const { default: init } = await import("./epd-studio.js");
+    await init();
+  } catch (error) {
+    const message = document.getElementById("loading");
+    if (message) message.textContent = `The studio could not start: ${error}`;
+    throw error;
+  }
+</script>
+</body>
+</html>

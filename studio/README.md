@@ -43,6 +43,24 @@ Default photograph settings:
 - Slight sharpen
 - Stucki error diffusion in linear light, serpentine scan
 
+## Web demonstration
+
+The same window and the same picture code also run in a browser, as WebAssembly. Pictures stay in the browser.
+
+```bash
+./web/build.sh                          # writes site/ at the root of the project
+python3 -m http.server -d ../site 8000  # then open http://localhost:8000
+```
+
+The script needs `wasm-bindgen`, in the version of `Cargo.lock`, and gives the command to install it. On GitHub, [`pages.yml`](../.github/workflows/pages.yml) builds and publishes the page at each change of the studio.
+
+Differences with the desktop application:
+
+- No **Send to device**: a page served over HTTPS may not call the board over plain HTTP. Export the PPM, then send it with `curl` or the desktop studio.
+- Files are downloaded, and nothing is remembered between visits.
+- There is one thread, so a photograph takes about 3 s.
+- About 3 % of the dots can fall on a neighbouring pixel, because the mathematical functions round differently. On the picture checked, the score was the same.
+
 ## GUI test MCP
 
 The studio embeds an MCP server for GUI tests: screenshot, activate named elements, and query status.

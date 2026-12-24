@@ -37,21 +37,27 @@ impl GamutMap {
             table: vec![[0.0; 3]; N * N * N],
         };
         let mut table = std::mem::take(&mut map.table);
-        let threads = std::thread::available_parallelism().map_or(1, |n| n.get());
-        let chunk = table.len().div_ceil(threads);
-        std::thread::scope(|scope| {
-            for (t, part) in table.chunks_mut(chunk).enumerate() {
-                let (map, surface) = (&map, &surface);
-                scope.spawn(move || {
-                    for (k, out) in part.iter_mut().enumerate() {
-                        let i = t * chunk + k;
-                        let light = [i / (N * N), i / N % N, i % N]
-                            .map(|v| srgb_to_linear(v as f32 / (N - 1) as f32));
-                        *out = map.closest(light, surface).map(linear_to_srgb);
-                    }
-                });
+        let fill = |start: usize, part: &mut [Vec3]| {
+            for (k, out) in part.iter_mut().enumerate() {
+                let i = start + k;
+                let light = [i / (N * N), i / N % N, i % N]
+                    .map(|v| srgb_to_linear(v as f32 / (N - 1) as f32));
+                *out = map.closest(light, &surface).map(linear_to_srgb);
             }
-        });
+        };
+        // A browser has no threads, and reports no parallelism.
+        let threads = std::thread::available_parallelism().map_or(1, |n| n.get());
+        if threads == 1 {
+            fill(0, &mut table);
+        } else {
+            let chunk = table.len().div_ceil(threads);
+            std::thread::scope(|scope| {
+                for (t, part) in table.chunks_mut(chunk).enumerate() {
+                    let fill = &fill;
+                    scope.spawn(move || fill(t * chunk, part));
+                }
+            });
+        }
         map.table = table;
         map
     }

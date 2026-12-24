@@ -9,4 +9,6 @@ The strips `compare_*.png` are made from wallpapers shipped with Ubuntu, in the 
 | `compare_manuej-Vor.png` | Vor | manuej |
 | `compare_endycal-Flying_Boxes_Light.png` | Flying Boxes, light version | endycal |
 
+`web_demo.png` shows the studio with Red Acer, by mendhak, under the same licence.
+
 `compare_demo.png` is made from the drawing of this project, `screen_sw/assets/demo.png`.

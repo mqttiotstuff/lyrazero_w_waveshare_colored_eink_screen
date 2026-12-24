@@ -2,6 +2,10 @@
 
 This project connects a **Luckfox Lyra Zero W** to a **Waveshare 7.3inch e-Paper HAT (F)** and drives the colour panel from Linux.
 
+**[Try the studio in your browser](https://frett27.github.io/lyra-zero-waveshare/)**: drop a picture, and see how seven inks can show it.
+
+[![The studio in a browser: a photograph and its seven-ink version](doc/images/web_demo.png)](https://frett27.github.io/lyra-zero-waveshare/)
+
 The HAT uses the same 40-pin positions as a Raspberry Pi. Power and ground sit on those positions on the Zero W. The signal pins do **not**: the RK3506B uses Rockchip Matrix IO (`RM_IO`), so SPI, reset, data/command and busy must be assigned in software. The Waveshare Raspberry Pi demo cannot run unchanged.
 
 The pin tables below come from the Luckfox Lyra Zero W schematic and the Waveshare HAT (F) documents. They are listed in [`datasheets/`](datasheets/README.md). The first image is drawn by the Rust program in [`screen_sw/`](screen_sw/README.md).
@@ -253,6 +257,7 @@ The same program runs an HTTP server at boot, so the studio can send pictures ov
 | Desktop dithering studio | Done, in [`studio/`](studio/README.md) |
 | HTTP server on the board, sending from the studio | Done, tested over USB |
 | Wi-Fi | Done, with `screen_sw/scripts/wifi.sh` |
+| Studio in a browser | Done, in [`studio/web/`](studio/README.md#web-demonstration) |
 | Sleep after refresh confirmed | Done: the demo sends deep sleep after refresh |
 
 ## References
@@ -280,4 +285,4 @@ The hardware documents are listed in [`datasheets/`](datasheets/README.md), with
 The project is under the [MIT licence](LICENSE), with these exceptions:
 
 - `bsp/vendor/` and `bsp/overlay/` hold device trees from Rockchip, Luckfox and Armbian, or derived from them. They are under GPL-2.0+ or MIT, as written in each file. `bsp/kernel/` holds the Luckfox kernel configuration, under the licence of the Linux kernel, GPL-2.0.
-- The photographs in `doc/images/compare_*.png` are listed in [`doc/images/CREDITS.md`](doc/images/CREDITS.md).
+- The photographs in `doc/images/compare_*.png`, `doc/images/web_demo.png` and `studio/web/samples/` are under CC BY-SA 4.0. Their authors are listed in [`doc/images/CREDITS.md`](doc/images/CREDITS.md) and [`studio/web/samples/CREDITS.md`](studio/web/samples/CREDITS.md).

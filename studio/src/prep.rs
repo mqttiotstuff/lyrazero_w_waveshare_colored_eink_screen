@@ -2,6 +2,7 @@ use crate::color::{clamp_u8, linear_to_srgb, linear_to_srgb_u8, srgb_to_linear};
 use crate::{HEIGHT, WIDTH};
 use image::imageops::FilterType;
 use image::{DynamicImage, ImageDecoder, ImageReader, Rgb32FImage, RgbImage};
+use std::io::Cursor;
 use std::path::Path;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -46,11 +47,18 @@ impl Default for PrepSettings {
     }
 }
 
-/// Load a picture the right way up: phones store the rotation as a tag.
 pub fn load_rgb(path: &Path) -> Result<RgbImage, String> {
-    let fail = |e: &dyn std::fmt::Display| format!("cannot open {}: {e}", path.display());
-    let mut decoder = ImageReader::open(path)
-        .and_then(|reader| reader.with_guessed_format())
+    let bytes =
+        std::fs::read(path).map_err(|e| format!("cannot open {}: {e}", path.display()))?;
+    decode_rgb(path, &bytes)
+}
+
+/// Read a picture the right way up: phones store the rotation as a tag.
+/// The name is only used to explain a failure.
+pub fn decode_rgb(name: &Path, bytes: &[u8]) -> Result<RgbImage, String> {
+    let fail = |e: &dyn std::fmt::Display| format!("cannot open {}: {e}", name.display());
+    let mut decoder = ImageReader::new(Cursor::new(bytes))
+        .with_guessed_format()
         .map_err(|e| fail(&e))?
         .into_decoder()
         .map_err(|e| fail(&e))?;

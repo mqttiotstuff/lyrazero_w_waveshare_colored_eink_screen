@@ -232,8 +232,11 @@ impl Palette {
     }
 
     pub fn load_json(path: &Path) -> Result<Self, String> {
-        let text = fs::read_to_string(path).map_err(|e| e.to_string())?;
-        let file: PaletteFile = serde_json::from_str(&text).map_err(|e| e.to_string())?;
+        Self::from_json(&fs::read(path).map_err(|e| e.to_string())?)
+    }
+
+    pub fn from_json(text: &[u8]) -> Result<Self, String> {
+        let file: PaletteFile = serde_json::from_slice(text).map_err(|e| e.to_string())?;
         let photo = file.colors.into_array();
         // Older files hold only photo colours: use those for the inks as well.
         Ok(match file.lab {
@@ -243,9 +246,12 @@ impl Palette {
     }
 
     pub fn save_json(&self, path: &Path) -> Result<(), String> {
+        fs::write(path, self.to_json()?).map_err(|e| e.to_string())
+    }
+
+    pub fn to_json(&self) -> Result<String, String> {
         let file = PaletteFile::from_palette(self);
-        let text = serde_json::to_string_pretty(&file).map_err(|e| e.to_string())?;
-        fs::write(path, text).map_err(|e| e.to_string())
+        serde_json::to_string_pretty(&file).map_err(|e| e.to_string())
     }
 }
 

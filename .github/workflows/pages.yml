@@ -1,0 +1,58 @@
+# Build the web demonstration of the studio and publish it on GitHub Pages.
+# Needs Settings > Pages > Source: GitHub Actions.
+name: Web demonstration
+
+on:
+  push:
+    branches: [main]
+    paths: ["studio/**", "screen_sw/assets/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/bin/wasm-bindgen
+            studio/target
+          key: studio-${{ hashFiles('studio/Cargo.lock') }}
+      - name: Install Rust
+        run: rustup update stable && rustup default stable
+      - name: Test the picture processing
+        run: cargo test --locked --lib
+        working-directory: studio
+      - name: Install wasm-bindgen, same version as the library
+        run: |
+          version=$(sed -n '/^name = "wasm-bindgen"$/{n;s/version = "\(.*\)"/\1/p;}' studio/Cargo.lock)
+          if [ "$(wasm-bindgen --version 2>/dev/null)" != "wasm-bindgen $version" ]; then
+            cargo install wasm-bindgen-cli --version "$version" --locked --force
+          fi
+      - name: Build the page
+        run: studio/web/build.sh
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

@@ -1,6 +1,7 @@
 use crate::palette::{ink_from_index, Ink};
 use crate::{HEIGHT, WIDTH};
-use image::RgbImage;
+use image::{ImageFormat, RgbImage};
+use std::io::Cursor;
 use std::path::Path;
 
 pub fn write_ppm(path: &Path, device: &RgbImage) -> Result<(), String> {
@@ -25,6 +26,13 @@ pub fn ppm_bytes(device: &RgbImage) -> Result<Vec<u8>, String> {
 
 pub fn write_png(path: &Path, img: &RgbImage) -> Result<(), String> {
     img.save(path).map_err(|e| e.to_string())
+}
+
+pub fn png_bytes(img: &RgbImage) -> Result<Vec<u8>, String> {
+    let mut out = Cursor::new(Vec::new());
+    img.write_to(&mut out, ImageFormat::Png)
+        .map_err(|e| e.to_string())?;
+    Ok(out.into_inner())
 }
 
 pub fn pack_4bit(indices: &[u8]) -> Result<Vec<u8>, String> {
